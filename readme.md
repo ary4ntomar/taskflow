@@ -4,19 +4,11 @@ TaskFlow is a task tracker for small teams. Create an organization, add teammate
 
 [Live demo](https://taskflow-v0001.vercel.app/) · [deployment.readme.md](./deployment.readme.md)
 
-## Screenshots
 
-<img width="1920" height="948" alt="TaskFlow screenshot 1" src="https://github.com/user-attachments/assets/bf8beba4-9026-45c0-801f-57b3530cd54c" />
 
-<img width="1920" height="948" alt="TaskFlow screenshot 2" src="https://github.com/user-attachments/assets/48fde5cb-ac20-4d69-a786-e409792df46e" />
+https://github.com/user-attachments/assets/32010171-77a1-4c36-b855-6dc973dd2c4d
 
-<img width="1920" height="948" alt="TaskFlow screenshot 3" src="https://github.com/user-attachments/assets/ead41fbb-45db-4c17-9d1f-b3d1ec9e6bd9" />
 
-<img width="1920" height="948" alt="TaskFlow screenshot 4" src="https://github.com/user-attachments/assets/de57eeb6-cb45-40f9-a250-462858594e27" />
-
-<img width="1920" height="948" alt="TaskFlow screenshot 5" src="https://github.com/user-attachments/assets/75e66d92-cf3d-4c8c-b964-96b6c5e949ac" />
-
-<img width="1920" height="948" alt="TaskFlow screenshot 6" src="https://github.com/user-attachments/assets/c315a742-3299-4c81-928a-d9af631e7454" />
 
 ## How TaskFlow works
 
