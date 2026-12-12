@@ -4,11 +4,7 @@ TaskFlow is a task tracker for small teams. Create an organization, add teammate
 
 [Live demo](https://taskflow-v0001.vercel.app/) · [deployment.readme.md](./deployment.readme.md)
 
-
-
-https://github.com/user-attachments/assets/32010171-77a1-4c36-b855-6dc973dd2c4d
-
-
+https://github.com/user-attachments/assets/53f2d17b-1f44-47cb-b011-ef590b5152c2
 
 ## How TaskFlow works
 
